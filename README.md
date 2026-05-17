@@ -2,4 +2,4 @@
 
 Hi , This is Umair Ashraf ,  I have done my Bachelor's from Islamia University of bahawalpur in 2018 in field of public administration.I have 7+ years of experience in public administration localy as well as international clients. I manages Businees physically as well as remotely. Currently , I am working on international companies where I manages B2B works as well as well as cold calling and manages remote meatings .I help national as well as international companies to grow and expand  their business on large scale using different strategies like Google Meta Ads , Tiktok Ads and Other social media ads like instagram ads , twitter ads and other various social media ads. I also have 7+ years of experience in OnPage Search Engine Optimization as well as OfPage Search Engine Optimization. I also have 4 years of experience in Code Thinker's , Optima Geeks, Code Lab System  and Quantum logics . This is my Experience .
 Below are my Professional profile of Linkedin:
-linkedin.com/Umair Ashraf
+https:linkedin.com/Umair Ashraf
